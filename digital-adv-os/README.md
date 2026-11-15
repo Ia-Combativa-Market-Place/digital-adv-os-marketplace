@@ -1,6 +1,6 @@
 # Digital Adv OS — Contencioso, Administrativo e LGPD
 
-Plugin `digital-adv-os` · versão 0.3.0 · Sbroggio Advocacia & IA Combativa.
+Plugin `digital-adv-os` · versão 0.3.3 · Sbroggio Advocacia & IA Combativa.
 
 Produto vendido sob licença de uso: o código pode estar em repositório público para viabilizar a instalação, mas não é software livre. Condições em [LICENCA](LICENCA).
 
@@ -56,4 +56,4 @@ Estados de cada item: `MINUTA PARA REVISÃO HUMANA` · `PENDENTE DE PROVA` · `P
 
 ## Licença e suporte
 
-Produto vendido sob licença de uso proprietária: leia [LICENCA](LICENCA) antes de usar. Suporte: **luis@sbroggio.io**.
+Produto vendido sob licença de uso proprietária: leia [LICENCA](LICENCA) antes de usar. Suporte: **suporte@iapx.pro**.

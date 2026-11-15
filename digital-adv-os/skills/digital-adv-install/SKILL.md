@@ -9,7 +9,7 @@ description: "Configura o Digital Adv OS — Contencioso, Administrativo e LGPD 
 
 # Instalação — Digital Adv OS — Contencioso, Administrativo e LGPD
 
-**Guidance only:** configurar não prova acesso, sigilo nem revisão jurídica. Instalação não é parecer. Suporte: luis@sbroggio.io.
+**Guidance only:** configurar não prova acesso, sigilo nem revisão jurídica. Instalação não é parecer. Suporte: suporte@iapx.pro.
 
 ## 1. O que esta porta faz e o que não faz
 
