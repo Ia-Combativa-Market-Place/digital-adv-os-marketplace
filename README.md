@@ -6,8 +6,8 @@ Produto vendido sob licença de uso: o código está em repositório público pa
 
 ## Instalação
 
-- **Claude Desktop (Cowork):** Personalização → Plugins → Adicionar → Adicionar marketplace → Adicionar de um repositório → `https://github.com/sbroggioadv/digital-adv-os-marketplace` → Sincronizar; depois instale **digital-adv-os**.
-- **Claude Code:** `claude plugin marketplace add sbroggioadv/digital-adv-os-marketplace` e `claude plugin install digital-adv-os@digital-adv-os-marketplace`.
+- **Claude Desktop (Cowork):** Personalização → Plugins → Adicionar → Adicionar marketplace → Adicionar de um repositório → `https://github.com/Ia-Combativa-Market-Place/digital-adv-os-marketplace` → Sincronizar; depois instale **digital-adv-os**.
+- **Claude Code:** `claude plugin marketplace add Ia-Combativa-Market-Place/digital-adv-os-marketplace` e `claude plugin install digital-adv-os@digital-adv-os-marketplace`.
 
 Depois de instalar, rode `/digital-adv-install` e conduza o caso por `/digital-adv-master`. Toda entrega é minuta para revisão do advogado.
 

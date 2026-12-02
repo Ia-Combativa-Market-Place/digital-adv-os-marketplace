@@ -19,8 +19,8 @@ Para o **advogado de qualquer polo** em caso digital: pessoa natural ou empresa 
 
 ## Como instalar
 
-- **Claude Desktop (Cowork):** Personalização → Plugins → Adicionar → Adicionar marketplace → Adicionar de um repositório → `https://github.com/sbroggioadv/digital-adv-os-marketplace` → Sincronizar; depois instale **digital-adv-os** em Plugins.
-- **Claude Code:** `claude plugin marketplace add sbroggioadv/digital-adv-os-marketplace` e `claude plugin install digital-adv-os@digital-adv-os-marketplace`.
+- **Claude Desktop (Cowork):** Personalização → Plugins → Adicionar → Adicionar marketplace → Adicionar de um repositório → `https://github.com/Ia-Combativa-Market-Place/digital-adv-os-marketplace` → Sincronizar; depois instale **digital-adv-os** em Plugins.
+- **Claude Code:** `claude plugin marketplace add Ia-Combativa-Market-Place/digital-adv-os-marketplace` e `claude plugin install digital-adv-os@digital-adv-os-marketplace`.
 
 Depois de instalar, rode `/digital-adv-install` para configurar a pasta privada dos casos e o primeiro caso, e conduza o caso por `/digital-adv-master`.
 
